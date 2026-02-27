@@ -1,0 +1,82 @@
+# ════════════════════════════════════════════════════════
+#  .dockerignore — WhatsApp AI Doctor Assistant
+#  Keeps Docker build context small and secrets out of image
+# ════════════════════════════════════════════════════════
+
+# ── Secrets & environment (NEVER bake into image) ────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+token.json
+google_token*.json
+
+# ── Python cache ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# ── Virtual environments (image uses its own) ─────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Tests (not needed at runtime) ────────────────────────
+tests/
+test_local.py
+pytest.ini
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# ── Dev tools & IDEs ─────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+.mypy_cache/
+pyrightconfig.json
+
+# ── Git history ───────────────────────────────────────────
+.git/
+.gitignore
+.github/
+
+# ── Documentation & extras (not needed in container) ──────
+README.md
+*.md
+api_tester.html
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+
+# ── MongoDB local data ────────────────────────────────────
+data/
+mongodb_data/
+
+# ── AI model weights (too large for image) ────────────────
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# ── Docker files themselves ───────────────────────────────
+docker-compose*.yml
+.dockerignore
+
+# ── OS generated ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Temporary files ───────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak

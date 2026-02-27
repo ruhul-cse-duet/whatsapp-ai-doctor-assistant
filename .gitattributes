@@ -1,0 +1,42 @@
+# ── Auto-normalize line endings ───────────────────────────
+* text=auto
+
+# ── Python ────────────────────────────────────────────────
+*.py        text eol=lf
+*.pyi       text eol=lf
+
+# ── Config & docs ─────────────────────────────────────────
+*.md        text eol=lf
+*.txt       text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.json      text eol=lf
+*.env       text eol=lf
+*.ini       text eol=lf
+*.cfg       text eol=lf
+*.toml      text eol=lf
+
+# ── Docker ────────────────────────────────────────────────
+Dockerfile  text eol=lf
+.dockerignore text eol=lf
+
+# ── Shell scripts (always LF) ────────────────────────────
+*.sh        text eol=lf
+
+# ── Web ───────────────────────────────────────────────────
+*.html      text eol=lf
+*.css       text eol=lf
+*.js        text eol=lf
+
+# ── Binary — never touch line endings ────────────────────
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.pdf       binary
+*.zip       binary
+*.gz        binary
+*.gguf      binary
+*.bin       binary
+*.safetensors binary

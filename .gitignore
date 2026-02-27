@@ -1,0 +1,112 @@
+# ════════════════════════════════════════════════════════
+#  .gitignore — WhatsApp AI Doctor Assistant
+#  Python / FastAPI / MongoDB / Docker project
+# ════════════════════════════════════════════════════════
+
+# ── Environment & Secrets (NEVER commit these) ────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ── Python cache ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# ── Virtual environments ──────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.Python
+
+# ── Pytest & coverage ────────────────────────────────────
+.pytest_cache/
+.cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+nosetests.xml
+test-results/
+
+# ── Build & distribution ──────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+MANIFEST
+
+# ── IDEs & editors ───────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+*.sln
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Jupyter Notebooks ─────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
+log/
+
+# ── Docker ───────────────────────────────────────────────
+docker-compose.override.yml
+
+# ── MongoDB local data ────────────────────────────────────
+data/
+mongodb_data/
+
+# ── LM Studio / AI model weights ─────────────────────────
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# ── Google credentials ────────────────────────────────────
+credentials.json
+token.json
+google_token*.json
+
+# ── OS generated ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ── mypy ─────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── pyright / pylance ─────────────────────────────────────
+pyrightconfig.json
+
+# ── Temporary files ───────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
